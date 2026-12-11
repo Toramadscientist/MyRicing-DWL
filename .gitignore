@@ -1,0 +1,8 @@
+dwl/colors.h
+dwl/dwl
+dwl/*-protocol.h
+dwl/*-protocol.c
+dwl/*.o
+kitty/colors.conf
+rofi/colors.rasi
+waybar/colors.css

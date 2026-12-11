@@ -1,0 +1,17 @@
+#!/bin/sh
+WALL_DIR="/home/ToraToru/wallpaper"
+
+if [ -n "$1" ]; then
+    IMG="$1"
+else
+    CHOICE=$(ls "$WALL_DIR" | rofi -dmenu -p "wallpaper")
+    [ -z "$CHOICE" ] && exit 0
+    IMG="$WALL_DIR/$CHOICE"
+fi
+
+ln -sf "$IMG" "$WALL_DIR/current"
+
+pkill swaybg
+swaybg -i "$IMG" -m fill >/dev/null 2>&1 &
+
+matugen image --source-color-index 0 "$IMG"

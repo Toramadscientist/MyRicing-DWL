@@ -1,0 +1,68 @@
+* {
+    border: none;
+    border-radius: 0;
+    font-family: monospace;
+    font-size: 12px;
+    min-height: 0;
+}
+
+window#waybar {
+    background-color: #16181a;
+    color: #cdd6f4;
+    border-bottom: 1px solid #2a2e33;
+}
+
+/* --- Tag / Workspace dwl --- */
+#tags button {
+    padding: 0 7px;
+    color: #585b70;
+    background: transparent;
+}
+
+/* Tag yang berisi jendela terbuka */
+#tags button.occupied {
+    color: #a6adc8;
+}
+
+/* Tag yang sedang aktif / fokus */
+#tags button.focused {
+    color: #5bc0be;
+    border-bottom: 2px solid #5bc0be;
+}
+
+/* Tag urgent */
+#tags button.urgent {
+    color: #ffb4ab;
+    border-bottom: 2px solid #ffb4ab;
+}
+
+#tags button:hover {
+    background: #23262b;
+    color: #ffffff;
+}
+
+/* --- Judul Window & Layout --- */
+#window {
+    color: #8992a4;
+    padding-left: 6px;
+}
+
+/* --- Modul Tengah & Kanan --- */
+#clock {
+    color: #e2e8f0;
+    font-weight: bold;
+}
+
+#pulseaudio,
+#network,
+#cpu,
+#memory,
+#tray {
+    padding: 0 6px;
+    color: #a6adc8;
+}
+
+#pulseaudio.muted,
+#network.disconnected {
+    color: #6c7086;
+}

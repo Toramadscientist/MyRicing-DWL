@@ -1,0 +1,25 @@
+[config]
+reload_apps = true
+
+[templates.waybar]
+input_path = '/home/ToraToru/.config/matugen/templates/waybar.css'
+output_path = '/home/ToraToru/.config/waybar/colors.css'
+post_hook = 'pkill -SIGUSR2 waybar'
+
+[templates.rofi]
+input_path = '/home/ToraToru/.config/matugen/templates/rofi.rasi'
+output_path = '/home/ToraToru/.config/rofi/colors.rasi'
+
+[templates.dwl]
+input_path = '/home/ToraToru/.config/matugen/templates/dwl-colors.h'
+output_path = '/home/ToraToru/dwl/colors.h'
+
+[templates.dwl_live]
+input_path = '/home/ToraToru/.config/matugen/templates/dwl-cache'
+output_path = '/home/ToraToru/.cache/dwl-colors'
+post_hook = 'pkill -SIGUSR1 dwl'
+
+[templates.kitty]
+input_path = '/home/ToraToru/.config/matugen/templates/kitty-colors.conf'
+output_path = '/home/ToraToru/.config/kitty/colors.conf'
+post_hook = 'pkill -SIGUSR1 kitty'
